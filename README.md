@@ -1,6 +1,6 @@
 ﻿# Scheduled Task Orchestrator API
 
-Backend para orquestar tareas programadas con NestJS, PostgreSQL, Redis y BullMQ. El proyecto está organizado como una API backend-only con worker asíncrono, documentación OpenAPI, autenticación JWT, rate limiting y ejecución completa con Docker Compose.
+Backend para orquestar tareas programadas con NestJS, PostgreSQL, Redis y BullMQ. El proyecto está organizado como una API backend con worker asíncrono, documentación OpenAPI, autenticación JWT, rate limiting y ejecución completa con Docker Compose.
 
 ## Qué resuelve
 
